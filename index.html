@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chat Application Login</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background-color: #f5f7fa;
+    }
+
+    /* Navbar */
+    nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background-color: #4a90e2;
+        padding: 15px 50px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: white;
+        z-index: 1000;
+    }
+
+    nav .logo {
+        font-size: 22px;
+        font-weight: bold;
+        letter-spacing: 1px;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+    }
+
+    nav ul li {
+        margin-left: 20px;
+    }
+
+    nav ul li a {
+        text-decoration: none;
+        color: white;
+        font-weight: 500;
+        padding: 6px 10px;
+        border-radius: 4px;
+        transition: 0.3s;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+        background-color: white;
+        color: #4a90e2;
+    }
+
+    /* Main Layout */
+    .main {
+        display: flex;
+        height: 100vh;
+        padding-top: 80px; /* space for navbar */
+    }
+
+    /* Left: Login Form */
+    .form-section {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 40px;
+    }
+
+    .login-box {
+        background-color: white;
+        padding: 40px;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        width: 350px;
+    }
+
+    .login-box h2 {
+        margin-bottom: 20px;
+        color: #4a90e2;
+        text-align: center;
+    }
+
+    .login-box input[type="text"],
+    .login-box input[type="password"] {
+        width: 100%;
+        padding: 12px;
+        margin: 8px 0;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 14px;
+    }
+
+    .login-box input:focus {
+        outline: none;
+        border-color: #4a90e2;
+        box-shadow: 0 0 5px rgba(74,144,226,0.5);
+    }
+
+    .login-box .remember {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 13px;
+        margin: 10px 0 15px 0;
+        color: #555;
+    }
+
+    .login-box button {
+        width: 100%;
+        padding: 12px;
+        background-color: #4a90e2;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+
+    .login-box button:hover {
+        background-color: #357abd;
+    }
+
+    .options {
+        display: flex;
+        justify-content: space-between;
+        font-size: 12px;
+        margin-top: 10px;
+    }
+
+    .options a {
+        color: #4a90e2;
+        text-decoration: none;
+    }
+
+    .options a:hover {
+        text-decoration: underline;
+    }
+
+    /* Right: Illustration */
+    .image-section {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 40px;
+    }
+
+    .image-section img {
+        max-width: 90%;
+        height: auto;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+        .main {
+            flex-direction: column;
+        }
+        .image-section {
+            order: -1;
+        }
+    }
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <div class="logo">ChatApp</div>
+    <ul>
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Plans</a></li>
+        <li><a href="#">Support</a></li>
+    </ul>
+</nav>
+
+<!-- Main Content -->
+<div class="main">
+    <!-- Left: Login Form -->
+    <div class="form-section">
+        <div class="login-box">
+            <h2>Welcome</h2>
+            <form>
+                <input type="text" placeholder="Username" required>
+                <input type="password" placeholder="Password" required>
+
+                <div class="remember">
+                    <input type="checkbox" id="remember">
+                    <label for="remember">Remember me</label>
+                </div>
+
+                <button type="submit">Login</button>
+                <div class="options">
+                    <span>New user? <a href="#">Sign Up</a></span>
+                    <a href="#">Forgot Password?</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Right: Illustration -->
+    <div class="image-section">
+        <img src="chat.png" alt="Chat Illustration">
+    </div>
+</div>
+
+</body>
+</html>
